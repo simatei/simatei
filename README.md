@@ -11,7 +11,7 @@ I'm a passionate software engineer with a knack for creating efficient and scala
 - ⚡ Fun fact: I enjoy hiking, reading sci-fi novels, and playing chess in my free time.
 
 ## Skills and Technologies
-- **Languages:** JavaScript, Python, , Ruby, Java, Go
+- **Languages:** JavaScript, Python, Rust, Ruby, Java, Go
 - **Frameworks and Libraries:** Vue, React, Node.js, Django, Spring Boot
 - **Databases:** SQL, MongoDB, PostgreSQL
 - **DevOps Tools:** Docker, Kubernetes, Jenkins, AWS, Azure
